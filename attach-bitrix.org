@@ -1,4 +1,4 @@
-`function OnBeforeEventAddHandler(&$event, &$lid, &$arFields, &$message_id, &$files)
+function OnBeforeEventAddHandler(&$event, &$lid, &$arFields, &$message_id, &$files)
 	{
 		if ($event == "FORM_FILLING_REFER_TO_THE_CHIEF_DOCTOR" || $event == "FORM_FILLING_ASK_QUESTION")
 		{
@@ -11,4 +11,4 @@
 				$files = [$file_id];
 			}
 		}
-	}`
+	}
